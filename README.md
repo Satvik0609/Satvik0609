@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 - 🎓 Pursuing **B.E. in Computer Science & Design** at *Dayananda Sagar College of Engineering, Bengaluru*
-- 🧠 Learning: **Data Structures and Alogorithms & Backend **
+- 🧠 Learning: Data Structures and Alogorithms & Backend Development
 - 💡 Interested in: **Machine Learning**, **Full Stack Web Development**
 - 🤝 Open to collaborating on **Open Source MERN/ML projects**
 - ⚡ Fun fact: I enjoy debugging complex issues as much as writing new features 😄
