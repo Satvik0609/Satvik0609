@@ -22,17 +22,6 @@
 
 ---
 
-### 💼 Projects
-
-#### 🛢 Petrol Pump Management System — *MERN, MySQL*  
-Designed and implemented a full-stack system for fuel dispensing, billing, and inventory tracking.  
-Enhanced data handling using DSA techniques, improving transaction efficiency by **30%**.
-
-#### 🪙 Minerals & Gold Detection using ML — *Python, Scikit-learn, Pandas*  
-Developed a machine learning model to predict mineral/gold occurrence using geospatial data.  
-Achieved **85% accuracy** using data preprocessing and supervised ML algorithms.
-
----
 
 ### 🏆 Achievements
 - 🥇 **Top 8 Finalist – MathWorks Hackathon 2024**  
