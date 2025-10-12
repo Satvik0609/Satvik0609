@@ -74,12 +74,6 @@ Achieved **85% accuracy** using data preprocessing and supervised ML algorithms.
   <img src="https://streak-stats.demolab.com?user=Satvik0609&theme=radical&hide_border=false" alt="Satvik's streak stats" />
 </p>
 
----
-
-### 🧠 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Satvik0609&theme=react-dark&hide_border=true" alt="GitHub Activity Graph" />
-</p>
 
 ---
 
